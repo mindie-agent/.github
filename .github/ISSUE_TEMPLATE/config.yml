@@ -1,8 +1,11 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Which repo does my change belong in?
+  - name: MindIE-Agent 主仓已迁移至 GitCode / Primary Repo on GitCode
+    url: https://gitcode.com/Ascend/MindIE-Agent/issues
+    about: Core MindIE-Agent development, Issues, PRs, and Releases now live on GitCode (Ascend/MindIE-Agent).
+  - name: Contribution routing table
     url: https://github.com/mindie-agent/.github/blob/main/CONTRIBUTING.md
-    about: Cross-repo routing table and the dependency direction rules.
-  - name: Architecture map
-    url: https://github.com/mindie-agent/.github/blob/main/docs/architecture.md
-    about: Deployment units, the three flows, trust boundaries, and what is out of scope.
+    about: Which repository to use for MindIE-Agent core vs. companion GitHub repositories.
+  - name: Architecture documentation (GitCode)
+    url: https://gitcode.com/Ascend/MindIE-Agent/blob/master/docs/architecture.md
+    about: Unified MindIE-Agent architecture and component boundaries.
